@@ -1,0 +1,8 @@
+{
+  "name": "chenyu-skill-proxy",
+  "version": "2.0.0",
+  "description": "辰于咨询 SKILL 代理服务 — Vercel 版（无需 VPN）",
+  "scripts": {
+    "vercel-build": "echo 'No build needed'"
+  }
+}
